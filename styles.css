@@ -114,7 +114,7 @@ section{position:relative}
 .hdr{position:fixed;inset:0 0 auto 0;z-index:70;display:flex;align-items:center;gap:.7rem;padding:.7rem var(--pad);transition:background .4s,box-shadow .4s}
 .hdr.is-scrolled{background:rgba(251,247,236,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(11,74,36,.1),0 12px 30px -20px rgba(7,46,23,.45)}
 .hdr__logo{display:flex;background:var(--crema);border-radius:999px;padding:.4rem 1rem;margin-right:auto;box-shadow:0 6px 20px -12px rgba(0,0,0,.5)}
-.hdr__logo img{height:52px;width:auto;background:none}
+.hdr__logo img{height:68px;width:auto;background:none}
 .hdr__nav{display:none}
 .burger{position:relative;width:44px;height:44px;border:0;background:transparent;cursor:pointer;flex:0 0 auto}
 .burger span{position:absolute;left:10px;right:10px;height:2px;background:var(--crema);border-radius:2px;transition:transform .5s var(--ease),top .5s var(--ease),background .3s}
@@ -449,7 +449,7 @@ body.menu-open .burger span:last-child{top:21px;transform:rotate(-45deg)}
 .foot__lead{font-size:1.1rem;color:var(--trigo);max-width:34ch}
 .foot__grid{display:grid;gap:2rem;padding-top:2.5rem;border-top:1px solid rgba(217,182,75,.25)}
 .foot__logo{display:inline-flex;background:var(--crema);border-radius:999px;padding:.4rem 1rem;margin-bottom:.8rem}
-.foot__logo img{height:52px;width:auto;background:none}
+.foot__logo img{height:68px;width:auto;background:none}
 .foot__grid h3{font:400 1.5rem/1 var(--f-display);text-transform:uppercase;color:var(--oro-brillo);margin-bottom:.6rem;letter-spacing:.04em}
 .foot__grid p,.foot__grid a{color:var(--trigo);font-size:.9rem;text-decoration:none;display:block;margin-bottom:.35rem}
 .foot__grid a:hover{color:var(--oro-brillo)}
@@ -467,6 +467,11 @@ body.menu-open .burger span:last-child{top:21px;transform:rotate(-45deg)}
 .wa-float__lbl.is-show{opacity:1;transform:none}
 .no-wa [data-wa],.no-wa .wa-float,.no-wa .form__submit{display:none!important}
 
+/* Celulares muy angostos (<360 px): el logo conserva su tamaño anterior para no empujar el menú */
+@media (max-width:359px){
+  .hdr__logo img{height:52px}
+}
+
 /* =========================================================
    ≥ 480 px
    ========================================================= */
@@ -481,8 +486,8 @@ body.menu-open .burger span:last-child{top:21px;transform:rotate(-45deg)}
 @media (min-width:768px){
   :root{--pad:2rem}
   .hdr{padding:.8rem 2rem}
-  .hdr__logo img{height:60px}
-  .foot__logo img{height:60px}
+  .hdr__logo img{height:78px}
+  .foot__logo img{height:78px}
   .seal{display:block;top:auto;bottom:130px;right:7rem;width:130px;height:130px}
   .hero__main{padding-bottom:4rem}
   .hero__col{margin-inline:0}
