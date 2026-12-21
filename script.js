@@ -4,7 +4,7 @@
    ========================================================= */
 
 // Número de WhatsApp del negocio (12 dígitos: 52 + 10). Única fuente en todo el sitio.
-const WHATSAPP_NUMBER = "522218365785";
+const WHATSAPP_NUMBER = "522228040504";
 
 (() => {
   'use strict';
