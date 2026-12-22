@@ -82,7 +82,7 @@ section{position:relative}
 #loader.is-open .ld__core{opacity:0}
 .ld__espiga{height:min(38svh,250px);aspect-ratio:1/3}
 .ld__card{background:var(--crema);border-radius:999px;padding:.4rem 1rem;animation:cardIn .9s .5s var(--ease) both}
-.ld__card img{height:84px;width:auto;background:none}
+.ld__card img{height:110px;width:auto;background:none}
 @keyframes cardIn{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
 .ld__count{font:400 2.6rem/1 var(--f-display);color:var(--oro-brillo);letter-spacing:.04em}
 .ld__count small{font-size:1.2rem;margin-left:.15rem}
@@ -332,6 +332,7 @@ body.menu-open .burger span:last-child{top:21px;transform:rotate(-45deg)}
 .bc--c{background:var(--trigo)}
 .bc__art{height:150px;margin-bottom:.6rem}
 .bc__art svg{height:100%;width:auto}
+.bc__art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 55%;border-radius:18px}
 .bc--a{min-height:340px}
 .chipmq{overflow:hidden;margin-top:1rem;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .chipmq>div{display:flex;gap:.5rem;width:max-content;animation:marq 26s linear infinite}
@@ -454,7 +455,7 @@ body.menu-open .burger span:last-child{top:21px;transform:rotate(-45deg)}
 .foot__lead{font-size:1.1rem;color:var(--trigo);max-width:34ch}
 .foot__grid{display:grid;gap:2rem;padding-top:2.5rem;border-top:1px solid rgba(217,182,75,.25)}
 .foot__logo{display:inline-flex;background:var(--crema);border-radius:999px;padding:.4rem 1rem;margin-bottom:.8rem}
-.foot__logo img{height:110px;width:auto;background:none}
+.foot__logo img{height:140px;width:auto;background:none}
 .foot__grid .foot__logo{display:inline-flex}
 .foot__grid h3{font:400 1.5rem/1 var(--f-display);text-transform:uppercase;color:var(--oro-brillo);margin-bottom:.6rem;letter-spacing:.04em}
 .foot__grid p,.foot__grid a{color:var(--trigo);font-size:.9rem;text-decoration:none;display:block;margin-bottom:.35rem}
@@ -493,12 +494,12 @@ body.menu-open .burger span:last-child{top:21px;transform:rotate(-45deg)}
   :root{--pad:2rem}
   .hdr{padding:.8rem 2rem;gap:.7rem}
   .hdr__logo{padding:.4rem 1rem}
-  .hdr__logo img{height:160px}
-  .hdr.is-scrolled .hdr__logo img{height:124px}
+  .hdr__logo img{height:190px}
+  .hdr.is-scrolled .hdr__logo img{height:132px}
   .hdr__cta{padding:.7rem 1.1rem;font-size:.78rem}
-  .foot__logo img{height:130px}
+  .foot__logo img{height:170px}
   .seal{display:block;top:auto;bottom:130px;right:7rem;width:130px;height:130px}
-  .hero__main{padding-top:12.5rem;padding-bottom:4rem}
+  .hero__main{padding-top:14.5rem;padding-bottom:4rem}
   .hero__col{margin-inline:0}
   .hero__meta{font-size:.85rem}
   .hero__sub{font-size:1.12rem}
